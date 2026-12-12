@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#102b59">
+<title>For Angeloh 💙</title>
+<style>
+:root{--navy:#07152f;--blue:#123b78;--electric:#4b91ff;--ice:#dceaff;--white:#f7faff}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(circle at 15% 5%,#1b4c91 0,#0a1d3d 38%,#050d20 100%);color:var(--white);font-family:Georgia,'Times New Roman',serif;padding:22px 14px 40px}
+.wrap{max-width:680px;margin:auto}
+header{text-align:center;padding:34px 18px 25px;border:1px solid #6da7ff55;border-radius:24px;background:linear-gradient(145deg,#173f79cc,#081a36dd);box-shadow:0 16px 45px #0006}
+.kicker{font:11px Arial,sans-serif;letter-spacing:4px;color:#a9ccff;text-transform:uppercase}
+h1{font-size:clamp(34px,8vw,54px);margin:12px 0 8px;letter-spacing:1px}
+header p{color:#d3e4ff;font:14px Arial,sans-serif;margin:0}
+.tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:22px 0}
+.tab{border:1px solid #7eb2ff66;border-radius:15px;padding:15px 12px;background:#102b54;color:#eaf3ff;font: bold 12px Arial,sans-serif;letter-spacing:1.2px;cursor:pointer;transition:.2s}
+.tab span{display:block;font:12px Georgia,serif;letter-spacing:0;color:#a9caff;margin-top:6px}
+.tab.active{background:linear-gradient(135deg,#367bd3,#17427f);border-color:#b8d7ff;box-shadow:0 7px 22px #1b66c866}
+.panel{display:none;border:1px solid #6da7ff66;border-radius:22px;padding:24px 21px;background:linear-gradient(155deg,#102b50f2,#09182ff5);box-shadow:0 18px 40px #0005;animation:appear .25s ease}
+.panel.active{display:block}
+@keyframes appear{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+.panel h2{font-size:25px;margin:0 0 15px;color:#c9e0ff}
+.panel p{font-size:17px;line-height:1.8;color:#f0f5ff;margin:0 0 13px}
+.small{font:12px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;color:#8dbaff;margin-bottom:13px}
+.musicline{padding:16px;border-left:3px solid var(--electric);background:#ffffff0b;border-radius:0 12px 12px 0}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+.choice{border:1px solid #8abaff;border-radius:999px;padding:12px 25px;background:#1b4d8d;color:white;font:bold 14px Arial,sans-serif;cursor:pointer}
+.choice.no{background:#0a1a34}
+#answer{margin-top:18px;padding:14px;border-radius:14px;background:#ffffff10;color:#d8e8ff;line-height:1.7;display:none}
+.poem{white-space:pre-line;font-style:italic;color:#d8e8ff!important}
+footer{text-align:center;color:#9ebce7;font:11px Arial,sans-serif;letter-spacing:2px;margin:24px 0 0}
+@media(min-width:520px){.tabs{grid-template-columns:repeat(4,minmax(0,1fr))}.tab{padding:17px 8px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="kicker">a little something for you</div>
+  <h1>For Angeloh 💙</h1>
+  <p>Four little corners, made with you in mind.</p>
+</header>
+
+<nav class="tabs" aria-label="Sections">
+  <button class="tab active" data-panel="blueprint">THE BLUEPRINT<span>Little Details</span></button>
+  <button class="tab" data-panel="soundtrack">SOUNDTRACK<span>Music</span></button>
+  <button class="tab" data-panel="vault">THE VAULT<span>One question</span></button>
+  <button class="tab" data-panel="uncensored">UNCENSORED<span>A little confession</span></button>
+</nav>
+
+<section class="panel active" id="blueprint">
+  <div class="small">01 / the blueprint</div>
+  <h2>Little details 💙</h2>
+  <p>Hiii there, baby boo. Najua umenimiss, but anyways… I just wanna say you're literally fun to talk to, like yayyy! You're so caring and a superrr cool type of dude.</p>
+  <p>And yesss, you yap a lot, and that's literally cute. You help me with my homework like awwwwww, baby boo. You wanna know the small details about me that no one seems to wanna know, but you actually wanna know — and that's cute.</p>
+  <p>Andddd I also wanna know those little details about you too, baby boo. The random things, the tiny preferences, the stories behind them… all of it.</p>
+</section>
+
+<section class="panel" id="soundtrack">
+  <div class="small">02 / soundtrack</div>
+  <h2>A little music moment 🎧</h2>
+  <p class="musicline">Young Thug on the speakers, good energy in the air — some songs just make an ordinary moment feel like its own little movie.</p>
+  <p>And I also know you love Lana Del Rey, so here's a line for you: <em>“I wanna kiss you hard in the pouring rain.”</em> I mean it. 💙</p>
+  <p>I hope every time a song you love comes on, it reminds you that somebody out here thinks you're pretty special.</p>
+</section>
+
+<section class="panel" id="vault">
+  <div class="small">03 / the vault</div>
+  <h2>Do you love meee? 🥹</h2>
+  <p>Like, actual love? No pressure — I just wanna know what your heart says.</p>
+  <div class="actions">
+    <button class="choice" id="yes">YES 💙</button>
+    <button class="choice no" id="no">NO 🙈</button>
+  </div>
+  <div id="answer" role="status"></div>
+</section>
+
+<section class="panel" id="uncensored">
+  <div class="small">04 / uncensored</div>
+  <h2>Something from my heart 💌</h2>
+  <p>I just wanna say I love you. Even if I don't say it much, I actually do. And yesss, I'm not always good at showing how much I love someone.</p>
+  <p>Maybe I'm just scared that if I give too much, I'll end up with the hardest heartbreak. I don't really know. I guess sometimes my heart wants to be brave, but another part of me is still learning how.</p>
+  <p>But I don't want you to mistake my quiet moments for a lack of care. You matter to me, and I'm glad I get to know you. 💙</p>
+  <div class="small" style="margin-top:26px">a little poem for you</div>
+  <p class="poem">You arrive in little moments,
+in the laughter after long days,
+in the stories that keep going,
+in the kind and thoughtful ways.
+
+I may not always find the words,
+or show my heart with ease,
+but there's a little place for you
+in all my happy memories.
+
+So here's a thought I'm sending
+beneath this sky of blue:
+out of all the little things,
+I'm glad I got to know you.</p>
+</section>
+<footer>MADE WITH A LITTLE EXTRA BLUE 💙</footer>
+</div>
+<script>
+const tabs=[...document.querySelectorAll('.tab')];
+const panels=[...document.querySelectorAll('.panel')];
+tabs.forEach(tab=>tab.addEventListener('click',()=>{
+  tabs.forEach(t=>t.classList.toggle('active',t===tab));
+  panels.forEach(p=>p.classList.toggle('active',p.id===tab.dataset.panel));
+}));
+const answer=document.getElementById('answer');
+document.getElementById('yes').addEventListener('click',()=>{
+  answer.style.display='block';
+  answer.textContent='AWWWW, you just made this little blue corner even sweeter. 🥹💙';
+});
+document.getElementById('no').addEventListener('click',()=>{
+  answer.style.display='block';
+  answer.textContent='Okayyy, honesty is allowed too. Thank you for answering me. 💙';
+});
+</script>
+</body>
+</html>
